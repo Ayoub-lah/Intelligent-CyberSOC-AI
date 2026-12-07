@@ -1,0 +1,26 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# Configuration
+python-dotenv
+
+# LLM Integration
+ollama
+
+# HTTP Clients
+requests
+httpx
+
+# Data Processing
+pandas
+numpy
+
+# Experimental Evaluation
+scikit-learn
+psutil
+
+# Testing
+pytest
