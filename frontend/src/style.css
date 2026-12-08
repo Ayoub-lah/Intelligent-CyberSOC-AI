@@ -1,0 +1,39 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e3ecfa;
+  background: #0c1423;
+  color-scheme: dark;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1180px; margin: auto; padding: 32px 24px; }
+header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #344157; margin-bottom: 28px; }
+header span, .meta, time, .row span { color: #aebdd3; }
+h1 { font-size: 1.8rem; letter-spacing: -.04em; }
+h2 { margin: 0 0 12px; font-size: 1.22rem; }
+h3 { margin: 24px 0 8px; font-size: 1rem; }
+p { margin: 0 0 12px; }
+.workspace { display: grid; grid-template-columns: minmax(240px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
+section { padding: 22px; background: #152135; border: 1px solid #344157; border-radius: 12px; }
+aside { display: grid; gap: 16px; }
+form, label { display: grid; gap: 8px; }
+form { gap: 14px; }
+button, input, select { font: inherit; border-radius: 7px; padding: 8px 12px; }
+input, select { width: 100%; color: inherit; background: #0c1423; border: 1px solid #52627b; }
+button { cursor: pointer; font-weight: 650; border: 1px solid transparent; color: #08182c; background: #85bdfa; }
+button:disabled { cursor: wait; opacity: .65; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #9adacb; outline-offset: 3px; }
+.secondary, .row { background: #202e45; color: inherit; border-color: #455773; }
+.queue, .audit { list-style: none; padding: 0; margin: 0; }
+.queue li + li { margin-top: 8px; }
+.row { width: 100%; display: grid; text-align: left; }
+.row[aria-pressed="true"] { border-color: #85bdfa; }
+.row span, time { font-size: .85rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.link { background: transparent; color: #a8d0ff; padding: 2px; text-decoration: underline; }
+.audit li { display: flex; gap: 8px 16px; flex-wrap: wrap; justify-content: space-between; padding: 8px 0; border-top: 1px solid #344157; }
+.risk { font-weight: 700; color: #a4edcd; }
+.risk.medium { color: #f5d48b; }
+.risk.high, .error { color: #ffbcb7; }
+@media (max-width: 700px) { .workspace { grid-template-columns: 1fr; } }

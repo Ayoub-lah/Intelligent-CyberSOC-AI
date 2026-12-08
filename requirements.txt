@@ -24,3 +24,6 @@ psutil
 
 # Testing
 pytest
+# Investigation workflow and graph
+langgraph
+neo4j

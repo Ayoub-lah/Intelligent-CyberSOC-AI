@@ -1,0 +1,10 @@
+[
+  {"id":"eval-01","query":"refus de connexion avec plusieurs mots de passe invalides","kind":"failed_logins","relevant":["SOC-AUTH-01"]},
+  {"id":"eval-02","query":"le propriétaire a changé ses identifiants et utilise le compte hors horaires habituels","kind":"failed_logins","relevant":["SOC-AUTH-02"]},
+  {"id":"eval-03","query":"détection antivirus sur un fichier signalé par un processus","kind":"endpoint_detection","relevant":["SOC-ENDPOINT-01"]},
+  {"id":"eval-04","query":"rechercher le même indicateur dans les journaux des autres postes","kind":"endpoint_detection","relevant":["SOC-ENDPOINT-02"]},
+  {"id":"eval-05","query":"un réglage enfreint la politique, vérifier les exceptions autorisées","kind":"policy_violation","relevant":["SOC-POLICY-01"]},
+  {"id":"eval-06","query":"consulter le ticket de maintenance et les changements de configuration récents","kind":"policy_violation","relevant":["SOC-POLICY-02"]},
+  {"id":"eval-07","query":"un processus de maintenance est signalé, confirmer si le réglage est autorisé","kind":"policy_violation","relevant":["SOC-POLICY-01","SOC-POLICY-02"]},
+  {"id":"eval-08","query":"fichier inconnu détecté après un accès au compte de maintenance","kind":"endpoint_detection","relevant":["SOC-ENDPOINT-01"]}
+]

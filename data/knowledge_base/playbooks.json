@@ -1,0 +1,8 @@
+[
+  {"id":"SOC-AUTH-01","kind":"failed_logins","title":"Échecs d’authentification","body":"Examiner les refus de connexion, les mots de passe invalides et les tentatives répétées. Vérifier si une authentification a réussi ensuite."},
+  {"id":"SOC-AUTH-02","kind":"failed_logins","title":"Contexte du compte","body":"Confirmer auprès du propriétaire si le compte était utilisé, si ses identifiants ont changé et si les horaires sont habituels."},
+  {"id":"SOC-ENDPOINT-01","kind":"endpoint_detection","title":"Verdict du poste","body":"Examiner la détection antivirus, le fichier signalé et le processus associé. Confirmer le verdict de l’agent de protection."},
+  {"id":"SOC-ENDPOINT-02","kind":"endpoint_detection","title":"Périmètre de la détection","body":"Vérifier les événements associés sur le poste et rechercher le même indicateur dans les journaux des autres postes."},
+  {"id":"SOC-POLICY-01","kind":"policy_violation","title":"Écart de politique","body":"Comparer le réglage signalé avec la politique de sécurité et les exceptions autorisées. Demander une confirmation au propriétaire."},
+  {"id":"SOC-POLICY-02","kind":"policy_violation","title":"Historique de configuration","body":"Consulter les changements de configuration, les modifications récentes et le ticket de maintenance associé à l’écart."}
+]
